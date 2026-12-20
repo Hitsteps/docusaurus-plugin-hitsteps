@@ -4,8 +4,10 @@ Hitsteps web analytics for [Docusaurus](https://docusaurus.io). Adds the Hitstep
 tracker to every page of your site with your Hitsteps site code — one option,
 no build-time network calls.
 
-New to Hitsteps? [Start your 7-day Pro trial](https://www.hitsteps.com/register.php?utm_source=docusaurus&utm_medium=plugin&utm_campaign=docusaurus_integration),
-add your website and copy its tracking code from **Settings → Tracking code**.
+New to Hitsteps? [Create your Hitsteps account](https://www.hitsteps.com/register.php?utm_source=docusaurus&utm_medium=plugin&utm_campaign=docusaurus_integration),
+add your website and copy its tracking code during Setup. Choose a plan and
+confirm your card to start your seven-day trial and unlock the dashboard.
+Billing starts after the trial unless you cancel before it ends.
 
 ## Install
 
@@ -29,8 +31,42 @@ module.exports = {
 };
 ```
 
-Find your site code in Hitsteps under **Settings → Tracking code** (it is the
-`code=` value of the tracking snippet there).
+Find your site code on the [Setup tracking-code step](https://www.hitsteps.com/plugin/?type=docusaurus)
+for your website, or under **Settings → Tracking code** if you have dashboard
+access. Copy the `code=` value of the tracking snippet.
+
+## Build and check your first visit
+
+1. Rebuild your Docusaurus site (for example, `npm run build` with the standard
+   build script) and deploy the new build.
+2. Open a published documentation page in a private window or on a phone
+   where your visits are not excluded. View the page source and look for
+   `hitsteps.dev` to check that the tag is present. Loading the code alone
+   does not confirm a recorded visit.
+3. Check that the visit reached Hitsteps:
+
+   - Signed up directly and still waiting to start your trial? Within seven
+     days of signup, return to **Setup → Verify installation** on the
+     tracking-code page and look for **First visit recorded**.
+   - If those seven days have elapsed and your trial is still pending,
+     choose a plan and confirm your card, then open a fresh test visit and
+     check the live dashboard.
+   - Already have dashboard access? Open the live dashboard and look for
+     your test visit.
+
+### Check navigation between docs pages
+
+With report access, try these three steps and look for each pageview:
+
+1. Open a documentation page (one expected pageview).
+2. Follow the internal **Next** link to another documentation page (one
+   expected pageview).
+3. Press your browser's **Back** button (one expected pageview of the
+   original page).
+
+In a disposable test of plugin 0.1.0 with Docusaurus 3.10.2, these three
+actions recorded exactly three accepted pageviews from one visitor, one per
+step. The disabled control recorded zero.
 
 ## Options
 
