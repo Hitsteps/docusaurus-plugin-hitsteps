@@ -101,6 +101,8 @@ test('injectHtmlTags adds exactly one inline loader script to the head', () => {
   assert.equal(tags.headTags.length, 1);
   const [tag] = tags.headTags;
   assert.equal(tag.tagName, 'script');
+  // The tag carries the Cloudflare Rocket Loader opt-out.
+  assert.deepEqual(tag.attributes, { 'data-cfasync': 'false' });
   assert.equal(tag.innerHTML, buildLoaderScript(CODE));
   assert.ok(!tags.bodyTags);
 });

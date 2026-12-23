@@ -1,6 +1,6 @@
 {
   "name": "docusaurus-plugin-hitsteps",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Hitsteps web analytics plugin for Docusaurus. Adds the Hitsteps tracking loader (SPA-aware) to every page with one option.",
   "type": "module",
   "main": "./index.js",
@@ -21,7 +21,7 @@
     "type": "git",
     "url": "git+https://github.com/Hitsteps/docusaurus-plugin-hitsteps.git"
   },
-  "homepage": "https://github.com/Hitsteps/docusaurus-plugin-hitsteps#readme",
+  "homepage": "https://www.hitsteps.com/plugin/?type=docusaurus",
   "bugs": {
     "url": "https://github.com/Hitsteps/docusaurus-plugin-hitsteps/issues"
   },

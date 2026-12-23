@@ -99,7 +99,10 @@ export default function hitstepsDocusaurusPlugin(context, options = {}) {
         headTags: [
           {
             tagName: 'script',
-            attributes: {},
+            // data-cfasync="false" opts the tag out of Cloudflare Rocket
+            // Loader, which would otherwise defer the loader and lose
+            // visitors who leave early. Docusaurus renders it onto the tag.
+            attributes: { 'data-cfasync': 'false' },
             innerHTML: buildLoaderScript(normalized.siteCode),
           },
         ],
