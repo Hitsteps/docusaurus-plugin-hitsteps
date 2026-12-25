@@ -1,8 +1,16 @@
 # docusaurus-plugin-hitsteps
 
+See who is on your site right now, where they came from and which pages they open. Click heatmaps show you what gets their attention.
+
 Hitsteps web analytics for [Docusaurus](https://docusaurus.io). Adds the Hitsteps
 tracker to every page of your site with your Hitsteps site code — one option,
 no build-time network calls.
+
+![Hitsteps live visitors and visitor journey, example data](https://raw.githubusercontent.com/Hitsteps/docusaurus-plugin-hitsteps/main/docs/images/live-visitors.png)
+
+![Hitsteps click heatmap on a page, example data](https://raw.githubusercontent.com/Hitsteps/docusaurus-plugin-hitsteps/main/docs/images/click-heatmap.png)
+
+See each step for Docusaurus, including how to check your first visit, in the [Docusaurus install guide](https://www.hitsteps.com/plugin/?type=docusaurus).
 
 New to Hitsteps? [Create your Hitsteps account](https://www.hitsteps.com/register.php?utm_source=docusaurus&utm_medium=plugin&utm_campaign=docusaurus_integration),
 add your website and copy its tracking code during Setup. Choose a plan and
